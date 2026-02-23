@@ -1,6 +1,6 @@
-# p3
+# B M I  C A L C U L A T O R
 
-A new Flutter project.
+Calculate your B.M.I using bmi calculator
 
 ## Getting Started
 
